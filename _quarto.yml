@@ -40,5 +40,5 @@ website:
 
 format:
   html:
-    theme: nasa.scss
+    theme: vsfr.scss
     toc: true
